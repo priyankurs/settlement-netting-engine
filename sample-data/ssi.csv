@@ -1,0 +1,4 @@
+counterparty,market,currency,safekeeping_account,counterparty_agent,netting_eligible
+BRKAUS33,US,USD,FUNDA-DTC-001,BRKAUS33,true
+BRKBGB2L,UK,GBP,FUNDA-CREST-01,BRKBGB2L,false
+BRKCDEFF,EU,EUR,FUNDB-CBF-001,BRKCDEFF,true
